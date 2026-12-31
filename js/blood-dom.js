@@ -1790,7 +1790,6 @@ export function initClientOps(doc = document, win = window) {
       const text = t.getAttribute("data-bw-copy") || "";
       const p = win.navigator?.clipboard?.writeText?.(text);
       if (p?.then) p.then(() => flashCopied(t)).catch(() => {});
-      else flashCopied(t);
     }
     if (t.hasAttribute("data-bw-tab")) {
       const [g, id] = (t.getAttribute("data-bw-tab") || "").split(":");
